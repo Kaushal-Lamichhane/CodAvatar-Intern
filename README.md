@@ -51,9 +51,9 @@ Each weekly folder contains a README documenting daily learning objectives, codi
 
 - [x] Week 1 — HTML & CSS
 - [x] Week 2 — JavaScript
-- [ ] Week 3 — TypeScript
-- [ ] Week 4 — React
-- [ ] Week 5 — Hooks & State
+- [x] Week 3 — TypeScript
+- [x] Week 4 — React
+- [x] Week 5 — Hooks & State
 - [ ] Week 6 — Routing & UI
 - [ ] Week 7 — APIs & GraphQL
 - [ ] Week 8 — Testing & Final Project
