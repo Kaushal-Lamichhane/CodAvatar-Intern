@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Learn REST fundamentals",
+      "description": "Understand HTTP methods and status codes.",
+      "status": "OPEN",
+      "priority": "HIGH"
+    },
+    {
+      "id": "2",
+      "title": "Practice fetch API",
+      "description": "Send HTTP requests and parse responses.",
+      "status": "IN_PROGRESS",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "3",
+      "title": "Inspect Network requests",
+      "description": "Inspect URL, headers, status and payload.",
+      "status": "DONE",
+      "priority": "LOW"
+    }
+  ]
+}
