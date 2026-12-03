@@ -1,0 +1,11 @@
+query GetTasks ($limit: Int!, $offset: Int!) {
+tasks(limit:$limit, offset:$offset) {
+items{
+    id
+    title
+    priority
+    status
+    }
+    total
+    }
+}

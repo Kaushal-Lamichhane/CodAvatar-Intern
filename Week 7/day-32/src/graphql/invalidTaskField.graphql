@@ -1,0 +1,10 @@
+query InvalidTaskField {
+tasks {
+    items {
+        id
+        title
+        description
+    }
+    total
+    }
+}

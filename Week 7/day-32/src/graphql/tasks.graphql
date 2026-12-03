@@ -1,0 +1,23 @@
+# Fetch a list of tasks from the server.
+
+query GetTasks($limit: Int!,offset:Int!) {
+    items {
+      id
+      title
+      priority
+      status
+    }
+    total
+  }
+}
+
+# Create a new task on the server.
+mutation CreateTask($input: TaskInput!) {
+  createTask(input: $input) {
+    id
+    title
+    priority
+    status
+    ownerId
+  }
+}
