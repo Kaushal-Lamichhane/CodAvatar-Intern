@@ -114,7 +114,7 @@ export default function TaskList() {
             onChange={(event) =>
               updateUrl({ status: event.target.value || null }, true)
             }
-            className="rounded border p-2"
+            className="rounded-lg border border-blue-500 bg-blue-50 px-3 py-2 text-gray-900 shadow-sm outline-none transition focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
           >
             <option value="">All statuses</option>
             <option value="OPEN">Open</option>
